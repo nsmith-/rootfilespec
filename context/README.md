@@ -8,12 +8,10 @@ superseded-by: —
 
 # rootfilespec context
 
-Start with [reader state](reader/state.md) to locate the implementation, the
-current issue trackers and the test that exercises a given boundary. The
+When a file won't read, start with [reader/state.md](reader/state.md). The
 [package README](../README.md) and [design document](../docs/design.md)
 introduce the data model.
 
-| File                         | Status    | What                                                                |
-| ---------------------------- | --------- | ------------------------------------------------------------------- |
-| `reader/state.md`            | active    | Reader coverage, known limits and upstream work.                    |
-| `reader/fixture-evidence.md` | reference | File opening, stored page bytes and the fixture checks behind them. |
+| File              | Status | What                                                                 |
+| ----------------- | ------ | -------------------------------------------------------------------- |
+| `reader/state.md` | active | Where to start when a file won't read, and the issues that track it. |
