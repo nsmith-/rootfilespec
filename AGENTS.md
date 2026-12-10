@@ -1,4 +1,4 @@
-Context root: . · standard: ~/.agents/context-workbench/standard.md · change 3
+Context root: . · change 3
 
 # rootfilespec contributor instructions
 

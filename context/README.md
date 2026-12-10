@@ -1,7 +1,7 @@
 ---
 status: active
 topic: index of rootfilespec context
-as-of: 2026-12-09 · America/Chicago
+as-of: 2026-12-10 · UTC
 read-when: starting work in this checkout
 superseded-by: —
 ---
@@ -17,7 +17,3 @@ introduce the data model.
 | ---------------------------- | --------- | ------------------------------------------------------------------- |
 | `reader/state.md`            | active    | Reader coverage, known limits and upstream work.                    |
 | `reader/fixture-evidence.md` | reference | File opening, stored page bytes and the fixture checks behind them. |
-
-These files follow the Context Workbench standard
-(`~/.agents/context-workbench/standard.md`). They can also be read directly as
-Markdown.

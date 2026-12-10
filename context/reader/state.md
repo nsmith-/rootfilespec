@@ -1,7 +1,7 @@
 ---
 status: active
 topic: reader coverage and upstream issue trackers
-as-of: 2026-12-09 · America/Chicago
+as-of: 2026-12-10 · UTC
 read-when: starting reader work or finding the evidence for a reported failure
 superseded-by: —
 ---

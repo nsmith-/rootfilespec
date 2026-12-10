@@ -1,7 +1,7 @@
 ---
 status: reference
 topic: reader entry points and versioned RNTuple fixture evidence
-as-of: 2026-12-09 · America/Chicago
+as-of: 2026-12-10 · UTC
 read-when: investigating reader failures or stored page checksums
 superseded-by: —
 ---
