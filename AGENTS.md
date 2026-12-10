@@ -1,7 +1,10 @@
+Context root: . · change 3
+
 # AGENTS.md
 
 Guidance for coding agents (and people) working on rootfilespec. Read
-`README.md` and `docs/design.md` first.
+`README.md` and `docs/design.md` first; [`context/README.md`](context/README.md)
+says where the reader stands and where to start when a file won't read.
 
 ## What this package is
 
@@ -51,6 +54,15 @@ open against it. In short:
   case's `case.toml`, under `gen/cases/` or `gen/written/`, pins values at file
   offsets.
 
+## Third-party checkouts
+
+`reference/root-io-spec` is Andres Rios-Tascon's project. Inside the submodule
+its own `AGENTS.md` applies, and changes go to root-io-spec, not here.
+
+| Checkout                 | Owner                 | Note                                                   |
+| ------------------------ | --------------------- | ------------------------------------------------------ |
+| `reference/root-io-spec` | ariostas/root-io-spec | Pinned specification and fixtures maintained upstream. |
+
 ## Setup
 
 ```sh
@@ -98,6 +110,8 @@ Without uv: `python -m venv .venv && source .venv/bin/activate`, then
   issue, not a silent fix.
 - File a new issue as a native sub-issue of its tracker where one fits: #66 for
   the bootstrap review, #9 for files that don't read yet.
+- A PR that fixes an issue listed in `context/reader/state.md` updates or
+  removes its row there.
 - One pull request per issue, or per tight group of related issues. A PR built
   on another says **Depends on #N** and is rebased when that one merges.
 - Commits are small. The message says what changed and why, with spec citations.

@@ -43,4 +43,5 @@ flag is refused, as the specification requires of a reader that does not
 implement it.
 
 Further details on the design decisions can be found in
-[docs/design.md](docs/design.md).
+[docs/design.md](docs/design.md). When a file won't read,
+[context/README.md](context/README.md) says where to start.
