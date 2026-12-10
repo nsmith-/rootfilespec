@@ -43,4 +43,5 @@ flag is refused, as the specification requires of a reader that does not
 implement it.
 
 Further details on the design decisions can be found in
-[docs/design.md](docs/design.md).
+[docs/design.md](docs/design.md). For reader coverage, known issues and fixture
+evidence, see the [repository context](context/README.md).

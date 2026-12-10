@@ -1,4 +1,9 @@
-# AGENTS.md
+Context root: . · standard: ~/.agents/context-workbench/standard.md · change 3
+
+# rootfilespec contributor instructions
+
+For the reader implementation, known limits and the tests behind them, see the
+[repository context](context/README.md).
 
 Guidance for coding agents (and people) working on rootfilespec. Read
 `README.md` and `docs/design.md` first.
@@ -50,6 +55,16 @@ open against it. In short:
 - `reference/root-io-spec/data/` holds small, byte-documented fixtures. Each
   case's `case.toml`, under `gen/cases/` or `gen/written/`, pins values at file
   offsets.
+
+## Third-party checkouts
+
+Before working in these checkouts or covered worktrees, read the complete
+applicable instruction chain in chunks, even if some was automatically loaded;
+honor AGENTS.override.md precedence.
+
+| Checkout                 | Owner                 | Note                                                   |
+| ------------------------ | --------------------- | ------------------------------------------------------ |
+| `reference/root-io-spec` | ariostas/root-io-spec | Pinned specification and fixtures maintained upstream. |
 
 ## Setup
 
